@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "env": {}
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python pipeline/instagram_pipeline.py*)",
+      "Bash(pip install*)",
+      "Bash(playwright install*)",
+      "Bash(npx @playwright/mcp*)"
+    ]
+  }
+}

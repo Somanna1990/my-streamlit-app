@@ -18,3 +18,7 @@ tqdm==4.66.1
 # System and Utilities
 pathlib==1.0.1
 python-dateutil==2.8.2
+
+# Instagram Content Pipeline — Alayna & Whisky
+anthropic>=0.40.0
+playwright>=1.44.0

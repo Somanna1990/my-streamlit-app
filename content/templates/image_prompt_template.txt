@@ -1,0 +1,22 @@
+Higgsfield Soul 2.0 — Image Prompt Template
+============================================
+
+[SCENE ACTION]
+Alayna, a 10-month-old baby girl with chubby cheeks and bright curious eyes, wearing a soft
+[OUTFIT COLOR] [OUTFIT TYPE], and Whisky, a fluffy honey-gold Golden Retriever puppy with
+soft brown eyes and a gently wagging tail, are [SPECIFIC ACTION DESCRIPTION].
+
+[COMPOSITION]
+Shot at eye level with the babies, [CAMERA ANGLE — e.g. "slightly low angle looking up"],
+shallow depth of field, [FOCAL POINT], warm golden bokeh in the background.
+[ADDITIONAL COMPOSITIONAL DETAIL — e.g. "close-up of Alayna's tiny hand on Whisky's fluffy ear"].
+
+[LIGHTING]
+Warm golden hour sunlight streaming through [LIGHT SOURCE — e.g. "a nearby window"],
+soft amber and golden tones, no harsh shadows, gentle rim light on Whisky's golden fur.
+
+[MOOD/ATMOSPHERE]
+[MOOD — e.g. "Pure joy and wonder"], heartwarming, magical everyday moment,
+cozy [SETTING — e.g. "living room floor with a soft cream blanket"].
+
+Photorealistic, 8K, cinematic color grade, warm golden tones, soft bokeh background.

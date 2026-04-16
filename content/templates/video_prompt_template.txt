@@ -1,0 +1,18 @@
+Seedance 2.0 — Video Prompt Template
+=====================================
+
+[PRIMARY MOTION]
+[ALAYNA'S MOTION — e.g. "Alayna slowly reaches her tiny hand forward, fingers opening with
+curiosity"], while [WHISKY'S MOTION — e.g. "Whisky's tail wags gently from side to side"].
+
+[SECONDARY MOTION]
+[ENVIRONMENTAL MOTION — e.g. "Tiny golden dust motes drift lazily through the warm sunlight.
+Alayna's soft knit outfit fabric shifts slightly with her breathing."]
+
+[CAMERA MOTION]
+[CAMERA MOVEMENT — e.g. "Slow, gentle push in toward their faces over 8 seconds, ending
+on a close-up of Alayna's wide eyes and Whisky's nose almost touching."]
+
+[TECHNICAL]
+Maintain warm golden lighting throughout. Smooth cinematic motion, no jarring cuts or
+sudden movements. 9:16 vertical frame, 8 seconds duration, 720p, soft film grain.
